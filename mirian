@@ -1,0 +1,23 @@
+[
+  {
+    "id": "001",
+    "nombre": "Luis Fernández",
+    "direccion": "Avenida Arequipa 890",
+    "celular": "99999999",
+    "tipo_cliente": "Premium"
+  },
+  {
+    "id": "002",
+    "nombre": "María Quispe",
+    "direccion": "Jirón Lima 450",
+    "celular": "98888777",
+    "tipo_cliente": "Normal"
+  },
+  {
+    "id": "003",
+    "nombre": "Carlos Rojas",
+    "direccion": "Calle Los Olivos 120",
+    "celular": "97777666",
+    "tipo_cliente": "Premium"
+  }
+]
